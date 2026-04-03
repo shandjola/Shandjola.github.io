@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portail Services & Taxes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d6efd">
+    <link rel="apple-touch-icon" href="image1.png">
+
+</head>
+<body>
+
+    <div class="bg-image"></div>
+
+    <div class="container py-5">
+        <h1 class="text-white text-center mb-5 fw-bold">Mes Services Municipaux</h1>
+        
+        <div class="row g-4 justify-content-center">
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Boutique')">
+                    <div class="card-body">
+                        <i class="bi bi-shop display-4 text-primary"></i>
+                        <h5 class="card-title mt-3">Boutique</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Pharmacie')">
+                    <div class="card-body">
+                        <i class="bi bi-capsule display-4 text-success"></i>
+                        <h5 class="card-title mt-3">Pharmacie</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Pharmacie')">
+                    <div class="card-body">
+                        <i class="bi bi-capsule display-4 text-success"></i>
+                        <h5 class="card-title mt-3">Pharmacie</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Pharmacie')">
+                    <div class="card-body">
+                        <i class="bi bi-capsule display-4 text-success"></i>
+                        <h5 class="card-title mt-3">Pharmacie</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Épicerie')">
+                    <div class="card-body">
+                        <i class="bi bi-basket2 display-4 text-warning"></i>
+                        <h5 class="card-title mt-3">Épicerie</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Épicerie')">
+                    <div class="card-body">
+                        <i class="bi bi-basket2 display-4 text-warning"></i>
+                        <h5 class="card-title mt-3">Épicerie</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Épicerie')">
+                    <div class="card-body">
+                        <i class="bi bi-basket2 display-4 text-warning"></i>
+                        <h5 class="card-title mt-3">Épicerie</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-4 col-lg-3">
+                <div class="card service-card h-100 text-center border-0 shadow" onclick="openService('Épicerie')">
+                    <div class="card-body">
+                        <i class="bi bi-basket2 display-4 text-warning"></i>
+                        <h5 class="card-title mt-3">Épicerie</h5>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="modal fade" id="serviceModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title" id="modalTitle">Service</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="d-grid gap-3">
+                        <button class="btn btn-outline-primary btn-lg py-3" onclick="handleAction('paiements')">
+                            <i class="bi bi-receipt me-2"></i> Consulter mes paiements
+                        </button>
+                        <button class="btn btn-outline-danger btn-lg py-3" onclick="handleAction('liste')">
+                            <i class="bi bi-list-check me-2"></i> Voir la liste des taxes à payer
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js')
+      .then(() => console.log("Service Worker enregistré !"))
+      .catch(err => console.log("Erreur SW :", err));
+  }
+</script>
+</body>
+</html>
